@@ -9,11 +9,10 @@ Welcome to the Notes wiki!
 # 1-TOEFL
 
 * Read
-  * [阅读笔记0322 TPO44]() | [阅读笔记0318-TPO40]()
+  * [阅读笔记 TPO44]() | [阅读笔记-TPO40]()
 * Write
-  * [Official 17 Task 2]() | [TPO8 Write Task2]()
-  * [写作模板总结0319]()
-  * [作文知识点0318]()
+  * 
+  * [Error Summary]()
 
 # 2-Python
 
