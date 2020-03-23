@@ -36,7 +36,7 @@
 
 2. 公式：
 
-   ![rendered_image](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image.png)
+   <img src="https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image.png" alt="rendered_image" style="zoom:50%;" />
 
    1. 其中P(d| Ci)=P(w1|Ci) P(w2|Ci) …P(wi|Ci) P(w1|Ci) …P(wm|Ci) 
    2. `P(wi|Ci)`就代表词汇wi属于类别Ci的概率。这其中就蕴含着朴素贝叶斯算法最大的两个缺陷。
@@ -139,9 +139,9 @@ L(x,λ)=f(x)- λTC(x)
    
    3. `如果偏差足够小`，我们就认为误差是很自然的样本误差，是测量手段不够精确导致或者偶然发生的，两者确确实实是独立的，此时`就接受原假设`；
 5. 如果`偏差大到一定程度`，使得这样的误差不太可能是偶然产生或者测量不精确所致，我们就认为`两者实际上是相关的`，即否定原假设，而接受备择假设。
-5. 那么用什么来衡量偏差程度呢？假设理论值为E（这也是数学期望的符号哦），实际值为x，如果仅仅使用所有样本的观察值与理论值的差值x-E之和![rendered_image1](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image1.png)
-7. 来衡量，单个的观察值还好说，当有多个观察值x1，x2，x3的时候，很可能x1-E，x2-E，x3-E的值有正有负，因而互相抵消，使得最终的结果看上好像偏差为0，但实际上每个都有偏差，而且都还不小！此时很直接的想法便是`使用方差代替均值`，这样就解决了正负抵消的问题，即使用:![rendered_image2203232](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2203232.png)
-8. 这时又引来了新的问题，对于500的均值来说，相差5其实是很小的（相差1%），而对20的均值来说，5相当于25%的差异，这是使用方差也无法体现的。因此应该考虑改进上面的式子，`让均值的大小不影响我们对差异程度的判断` `式（1）:`![rendered_image22032233](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image22032233.png)
+5. 那么用什么来衡量偏差程度呢？假设理论值为E（这也是数学期望的符号哦），实际值为x，如果仅仅使用所有样本的观察值与理论值的差值x-E之和<img src="https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image1.png" alt="rendered_image1" style="zoom:50%;" />
+7. 来衡量，单个的观察值还好说，当有多个观察值x1，x2，x3的时候，很可能x1-E，x2-E，x3-E的值有正有负，因而互相抵消，使得最终的结果看上好像偏差为0，但实际上每个都有偏差，而且都还不小！此时很直接的想法便是`使用方差代替均值`，这样就解决了正负抵消的问题，即使用:<img src="https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2203232.png" alt="rendered_image2203232" style="zoom:50%;" />
+8. 这时又引来了新的问题，对于500的均值来说，相差5其实是很小的（相差1%），而对20的均值来说，5相当于25%的差异，这是使用方差也无法体现的。因此应该考虑改进上面的式子，`让均值的大小不影响我们对差异程度的判断` `式（1）:`<img src="https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image22032233.png" alt="rendered_image22032233" style="zoom:50%;" />
 9. 上面这个式子已经相当好了。实际上这个式子就是`卡方检验使用的差值衡量公式`。当提供了数个样本的观察值`x1，x2，……xi ，……xn`之后，代入到`式（1）`中就可以求得卡方值，用这个值与事先设定的阈值比较，如果大于阈值（即偏差很大），就认为原假设不成立，反之则认为原假设成立。
 
 5. 在文本分类问题的`特征选择阶段`，我们主要关心`一个词t（一个随机变量）`与`一个类别c（另一个随机变量）`之间是否相互独立？如果独立，就可以说词t对类别c完全没有表征作用，即我们根本无法根据t出现与否来判断一篇文档是否属于c这个分类。但与最普通的卡方检验不同，我们不需要设定阈值，因为很难说词t和类别c关联到什么程度才算是有表征作用，我们只想借用这个方法来选出一些最最相关的即可。
@@ -168,28 +168,28 @@ L(x,λ)=f(x)- λTC(x)
 
 6. 那么理论值是什么呢？以包含“篮球”且属于“体育”类别的文档数为例。`如果原假设是成立的，即“篮球”和体育类文章没什么关联性`，那么在所有的文章中，“篮球”这个词都应该是等概率出现，而不管文章是不是体育类的。这个概率具体是多少，我们并不知道，但他应该体现在观察结果中（就好比抛硬币的概率是二分之一，可以通过观察多次抛的结果来大致确定），因此我们可以说这个概率接近
 
-     ![rendered_image2203234](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2203234.png)
+     <img src="https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2203234.png" alt="rendered_image2203234" style="zoom: 50%;" />
 
   （因为`A+B是包含“篮球”的文章数`，除以总文档数就是“篮球”出现的概率，当然，这里认为在一篇文章中出现即可，而不管出现了几次）而`属于体育类的文章数为A+C`，在这些个文档中，应该有
 
-![rendered_image2203235](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2203235.png)
+<img src="https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2203235.png" alt="rendered_image2203235" style="zoom:50%;" />
 
   篇包含“篮球”这个词（数量乘以概率嘛）。
   此时对这种情况的差值就得出了（套用式（1）的公式），应该是
 
-![rendered_image2203236](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2203236.png)
+<img src="https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2203236.png" alt="rendered_image2203236" style="zoom:50%;" />
 
   同样，我们还可以计算剩下三种情况的差值D12，D21，D22。有了所有观察值的差值，就可以计算“篮球”与“体育”类文章的卡方值
   ![img](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/lanqiu.jpg)
   把D11，D12，D21，D22的值分别代入并化简，可以得到![img](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/lanqiu1.jpg)
   词t与类别c的卡方值更一般的形式可以写成
 
-![rendered_image2203237](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2203237.png)
+<img src="https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2203237.png" alt="rendered_image2203237" style="zoom:50%;" />
 
   式（2）
   接下来我们就可以计算其他词如“排球”，“产品”，“银行”等等与体育类别的卡方值，然后根据大小来排序，选择我们需要的最大的数个词汇作为特征项就可以了。实际上式（2）还可以进一步化简，注意如果给定了一个文档集合（例如我们的训练集）和一个类别，则N，M，N-M（即A+C和B+D）对同一类别文档中的所有词来说都是一样的，而我们只关心一堆词对某个类别的卡方值的大小顺序，而并不关心具体的值，因此把它们从式（2）中去掉是完全可以的，故实际计算的时候我们都使用`式（3）:`
 
-![rendered_image2003238](https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2003238.png)
+<img src="https://cdn.jsdelivr.net/gh/yunfanfan/OSS@master/uPic/rendered_image2003238.png" alt="rendered_image2003238" style="zoom:50%;" />
 
 10. 针对英文纯文本的实验结果表明：作为特征选择方法时，卡方检验和信息增益的效果最佳（相同的分类算法，使用不同的特征选择算法来得到比较结果）；文档频率方法的性能同前两者大体相当，术语强度方法性能一般；互信息方法的性能最差。
 11. 但卡方检验也并非就十全十美了。回头想想A和B的值是怎么得出来的，`它统计文档中是否出现词t，却不管t在该文档中出现了几次，这会使得他对低频词有所偏袒（因为它夸大了低频词的作用）`。甚至会出现有些情况，一个词在一类文章的每篇文档中都只出现了一次，其卡方值却大过了在该类文章99%的文档中出现了10次的词，其实后面的词才是更具代表性的，但只因为它出现的文档数比前面的词少了“1”，特征选择的时候就可能筛掉后面的词而保留了前者。`这就是卡方检验著名的“低频词缺陷“`。因此卡方检验也经常同其他因素如词频综合考虑来扬长避短。
