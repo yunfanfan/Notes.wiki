@@ -37,3 +37,9 @@
 [理解LSTM网络_网络_程引的专栏-CSDN博客](https://blog.csdn.net/ycheng_sjtu/article/details/48792467)
 
 > 学习LSTM
+
+# 2020.3.26
+
+[一文带你速览分层注意力网络在文本分类中的应用 | 机器之心](https://www.jiqizhixin.com/articles/2019-06-04-3)
+
+> 类似于我的论文译文

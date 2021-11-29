@@ -1,0 +1,4 @@
+[
+  "{\n  \"data\" : \"{\\n  \\\"version\\\" : \\\"v1\\\",\\n  \\\"token\\\" : \\\"\\\"\\n}\",\n  \"name\" : \"SMMS\",\n  \"type\" : \"smms\",\n  \"id\" : \"1584951954\"\n}",
+  "{\n  \"id\" : \"1584952237\",\n  \"type\" : \"github\",\n  \"name\" : \"GitHub\",\n  \"data\" : \"{\\n  \\\"domain\\\" : \\\"https:\\\\\\\/\\\\\\\/cdn.jsdelivr.net\\\\\\\/gh\\\\\\\/yunfanfan\\\\\\\/OSS@master\\\",\\n  \\\"branch\\\" : \\\"master\\\",\\n  \\\"useCdn\\\" : true,\\n  \\\"owner\\\" : \\\"yunfanfan\\\",\\n  \\\"saveKeyPath\\\" : \\\"uPic\\\\\\\/{year}\\\\\\\/{month}\\\\\\\/{filename}{.suffix}\\\",\\n  \\\"repo\\\" : \\\"OSS\\\",\\n  \\\"token\\\" : \\\"d4c8622d6afc5469b6ba5abc231327af746af855\\\"\\n}\"\n}"
+]

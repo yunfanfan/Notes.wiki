@@ -6,9 +6,9 @@
 
 错误原因：句子意思理解不到位
 
-“One of the groups whose fossils are especially common in rocks deposited in fresh water is the lobe-finned fish.“
-
-淡水沉积岩石中十分常见的是一种叶状鳍鱼化石。
+> “One of the groups whose fossils are especially common in rocks deposited in fresh water is the lobe-finned fish.“
+>
+> 淡水沉积岩石中十分常见的是一种叶状鳍鱼化石。
 
 lobe-fined fish仅仅在这里指一个例子
 
@@ -42,12 +42,57 @@ aggressively 激烈的
 
 # Passage 3
 
+## 第一题：
+
+关键词：“seagrasses in calm ocean waters”
+
+这题虽然做对了，但是花了快4min。其实认真读第一段是可以梳理好结构的。第一段不能完全靠找关键词，还是应该快速的通段读一遍。
+
+同义：whereas meadows in relatively calm waters tend to form flat, extensive carpets.
+
+B. They tend to form beds covering large areas along the ocean floor.
+
 ## 第二题：
+
+> which of the following is MOST likely to describe a bed in which seagrasses reach the surface of the water?
+
+没有怎么读懂这个题，翻译是：“下列哪项最有可能描述海草到达水面的河床？”
+
+根据“seagrasses reach the surface of the water”定位到第一段最后两句，
+
+> The seagrass beds, in turn, dampen wave action, particularly if the blades reach the water surface. This damping effect can be significant to the point where just one meter into a seagrass bed the wave motion can be reduced to zero.
+
+关键词是dampen (v 抑制，使潮湿)，blade (叶片，刀片)。意为“如果海草床的叶片能长到海面上，就会抑制wave action”。所以选 A. The water is almost completely still.
+
+## 第三题：句子简化题
+
+用时2min50s，虽然做对了，但用时太长。
+
+> **Seagrass beds under the influence of strong currents tend to have many of the lighter particles, including seagrass debris, moved out, whereas beds in weak current areas accumulate lighter detrital material.** 
+
+A. Light particles and debris collect in some seagrass beds, but are washed out of those affected by strong currents.
+
+其实根据whereas转折就可以很快排除了。
+
+分析句意也比较简单：
+
+strong currents move out particles，weak current accumulate mateiral
 
 ## 第四题：
 
+**“derive”** = obtain 获得
+
+v.
+获得;取得;得到;(使)起源;(使)产生
+
 ## 第五题：
 
+定位：“sediments that collect in seagrass beds”
+
+
+
 ## 第八题：
+
+
 
 ## 第十一题：
