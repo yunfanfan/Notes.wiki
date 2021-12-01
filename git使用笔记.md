@@ -18,3 +18,6 @@ git config pull.rebase false
 git config --global http.sslVerify "false"
 ```
 
+[Git gnutls_handshake() failed解决办法 - 青山牧云人 - 博客园](https://www.cnblogs.com/ArsenalfanInECNU/p/11327617.html)
+
+很简单，把https换成http
